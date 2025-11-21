@@ -1,0 +1,10 @@
+{
+	"id": "obsidian-copy-to",
+	"name": "Copy To",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Adds a 'Store copy in...' context action to notes, which stores a copy of the note in a selected folder.",
+	"author": "mckirk",
+	"authorUrl": "https://github.com/mckirk/obsidian-copy-to",
+	"isDesktopOnly": false
+}
